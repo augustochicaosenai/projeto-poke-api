@@ -1,0 +1,75 @@
+.cards-container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 30px 3%;
+    align-items: stretch;
+}
+
+.card {
+    text-decoration: none;
+    border-radius: 16px;
+    padding: 15px 15px 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.50);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.50);
+}
+
+.card h2 {
+    font-size: 1.8rem;
+    font-weight: normal;
+    margin-bottom: 15px;
+    color: #111;
+    font-family: 'Pokemon', Arial, Helvetica, sans-serif;
+}
+
+.logo-area h1 {
+    font-family: 'Pokemon', Arial, Helvetica, sans-serif;
+    font-size: 2.2rem;
+    color: #111;
+}
+
+.img-box {
+    background-color: #fff;
+    width: 100%;
+    flex: 1;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    overflow: hidden; /* Impede a imagem de vazar para fora do quadrado branco */
+}
+
+.img-box img {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+    transform: scale(3.3); /* Remove o zoom que estava cortando a imagem */
+}
+
+.agua { background-color: #1aa3d8; }
+.fogo { background-color: #e52d27; }
+.grama { background-color: #7ac74c; }
+.eletrico { background-color: #f7d02c; }
+
+@media (max-width: 950px) {
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+}

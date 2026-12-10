@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@font-face {
+  font-family: 'Pokemon'; /* Escolha o nome que você quiser usar depois */
+  src: url('../fonts/Pokemon\ Solid.ttf') format('truetype'); /* Caminho do arquivo */
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'PokemonClaro'; /* Escolha o nome que você quiser usar depois */
+  src: url('../fonts/Pokemon\ Hollow.ttf') format('truetype'); /* Caminho do arquivo */
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+    background-color: #f7f9e4;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f7f9e4;
+    border: 2px solid #2e7d32;
+    display: flex;
+    flex-direction: column;
+}
+
+.cabecalho {
+    background-color: #f6fa9b;
+    border-bottom: 2px solid #2e7d32;
+    padding: 15px 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo-area h1 {
+    font-family: 'Pokemon', Arial, Helvetica, sans-serif;
+    font-size: 2.2rem;
+    color: #111;
+}
+
+.pokebola {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    border-radius: 50%;
+    border: 3px solid #000;
+    background: linear-gradient(to bottom, #e53935 47%, #000 47%, #000 53%, #fff 53%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pokebola-centro {
+    width: 18px;
+    height: 18px;
+    background-color: #fff;
+    border: 3px solid #000;
+    border-radius: 50%;
+}
+
+.menu-area {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.botoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-topo {
+    background-color: #fff;
+    color: #111;
+    text-decoration: none;
+    border: 1px solid #999;
+    border-radius: 20px;
+    padding: 8px 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s;
+}
+
+.btn-topo:hover {
+    background-color: #f0f0f0;
+}
+
+@media (max-width: 550px) {
+    .cabecalho {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 35px;
+    }
+
+    .logo-area {
+        gap: 15px;
+    }
+
+    .menu-area {
+        align-items: center;
+        width: 100%;
+    }
+
+    .botoes {
+        margin-top: 5px;
+        width: 100%;
+        justify-content: center;
+    }
+}
+
